@@ -1,0 +1,8 @@
+python-telegram-bot==20.7
+groq
+duckduckgo-search
+sentence-transformers
+wikipedia-api
+requests
+beautifulsoup4
+numpy
